@@ -1,0 +1,59 @@
+body {
+    background-image: url("station.jpg");
+    background-size: cover;
+    background-position: center;
+    /* This part centers the white card on the screen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    width: 300px; /* Fixed width like your reference */
+    border: 3px solid black; /* Strong border from the image */
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 60px;
+    margin: 10px 0;
+}
+
+button {
+    display: block; /* Makes buttons stack on top of each other */
+    width: 100%;    /* Makes buttons full width of the card */
+    margin: 10px 0;
+    padding: 15px;
+    border: 2px solid black;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#increment-btn {
+    background: #2b2d84; /* Navy blue color from your reference */
+}
+
+#save-btn {
+    background: #1e7a46; /* Forest green color from your reference */
+}
+
+#save-el {
+    font-weight: bold;
+    color: black; /* Changed from blue to match the new look */
+    margin-top: 20px;
+}
